@@ -1,14 +1,12 @@
-FPV DRONE FOR GTA VI - TEST VERSION 10
+FPV DRONE FOR GTA VI - TEST VERSION 11
 ======================================
 Fly an FPV drone with real-style handling around the city, seen through its own camera.
 It is an early version: expect rough edges, and please report them.
 
 NEW IN THIS VERSION
-  - People you knock out fly the way the drone was going, instead of dropping where they stand. The
-    faster you hit them, the further. Riders too, whether you hit them or their bike.
-  - Knockouts start at 11 mph (18 km/h). Riders come off from about 7 mph (11 km/h).
-  - K gives the drone a body that shows in windows: a kettlebell, as a stand-in for now. The menu calls
-    this the Lakitu toggle. It is off to start with.
+  - Camera filters: CCTV, thermal, night vision, infrared, black and white, old film, VHS tape, analog
+    FPV (it breaks up with distance), neon and cold. Page Up and Page Down in flight, or R2 and L2.
+    The picture goes back to normal when you return to your character.
 
 
 YOU NEED
@@ -62,6 +60,8 @@ CONTROLS IN FLIGHT
   D-pad right        M            Flight mode: acro, hover, angle
   D-pad up, down     Up, Down     Camera tilt
                      K            Drone body on or off, to see it in windows
+  R2, L2             Page Up, Page Down
+                                  Next or previous camera filter
                      F5           Change between PS5 controller and radio
                      O            Set up the radio's sticks again
                      T            Set up the radio's toggles again, or skip that
@@ -83,6 +83,7 @@ GOOD TO KNOW
   - Glass is solid until something breaks it. The drone only breaks car windows.
   - Hitting people at speed knocks them out and can bring the police. In a mission it could
     make you fail. To switch it off, set knockouts=0 as below.
+  - filter=0 is the camera filter, 0 (off) to 10. H also hides the lettering of CCTV and VHS tape.
   - people_push=100 is how far knocked out people fly, 0 to 200. 0: they drop where they stand.
   - Each of these turns one thing off: reactions=0 (people and drivers), car_damage=0 (dents, windows,
     alarms), hit_markers=0, hold_phone=0 (looking at the phone).
@@ -105,7 +106,8 @@ REPORTING A PROBLEM
   - the lines with [FpvDrone] in the loader's log (LarpMoreBetter: bin\vise.log, Tequila:
     native\vise.log). The log is replaced each time the game starts, so copy it first. Send only
     those lines: the rest can show your Windows user name.
-  Most useful to know: do people fly the right way and about as far as you would expect, does the
+  Most useful to know: do all ten filters show, is any too strong or too weak, is the picture normal
+  again after returning with one on, do people fly the right way and about as far as you would expect, does the
   drone's body show in windows and mirrors and stay out of your view, do you see the display, does hover mode hold its height and stay clear of the
   ground, do near passes on people count as they should, does the small picture show the locked
   target and its arrow, do cars dent, do riders fall off, does the target lock hold, does the drone
